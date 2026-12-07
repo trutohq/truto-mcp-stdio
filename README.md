@@ -20,7 +20,7 @@ Implements the [MCP Streamable HTTP transport](https://modelcontextprotocol.io/s
 
 ### Download Pre-built Binaries
 
-Download the latest release from the [GitHub releases page](https://github.com/truto/truto-mcp-stdio/releases). Choose the appropriate binary for your platform:
+Download the latest release from the [GitHub releases page](https://github.com/trutohq/truto-mcp-stdio/releases). Choose the appropriate binary for your platform:
 
 - Linux (amd64): `truto-mcp-stdio-linux-amd64-v<version>`
 - macOS (Intel): `truto-mcp-stdio-darwin-amd64-v<version>`
